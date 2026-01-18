@@ -1,0 +1,104 @@
+uvicorn fastapi_client:app --reload --host 0.0.0.0 --port 8001
+uvicorn fastapi_client:app --host 0.0.0.0 --port 8001 &
+
+python3 mcp2.py
+
+python3 mcp_auth_server.py
+
+
+=================== json rpc request =======
+curl -X POST -H "Content-Type: application/json" -H "Accept: application/json, text/event-stream" -H "x-api-key: my_secret_api_key" -d '{"jsonrpc": "2.0", "method": "tools/list", "id": 1}' http://localhost:8009/mcp
+
+curl -X POST -H "Content-Type: application/json" -H "Accept: application/json, text/event-stream" -d '{"jsonrpc": "2.0", "method": "tools/list", "id": 1}' http://localhost:8009/mcp
+
+
+========== new guide to install ====================
+
+uvicorn fastapi_client:app --host 0.0.0.0 --port 8001 &
+
+sleep 3 && curl --location 'http://127.0.0.1:8001/llm' --header 'Content-Type: application/json' --header 'x-mcp-api-key: wrong_key' --data '{"query": "what is 2 + 2"}'
+
+
+uvicorn fastapi_client:app --host 0.0.0.0 --port 8001 &
+
+leep 3 && curl --location 'http://127.0.0.1:8001/llm' --header 'Content-Type: application/json' --header 'x-mcp-api-key: my_secret_api_key' --data '{"query": "what is 2 + 2"}'
+
+1. ❌ Wrong API Key (Rejected by MCP Server):
+
+curl --location 'http://127.0.0.1:8001/llm' \
+--header 'Content-Type: application/json' \
+--header 'x-mcp-api-key: wrong_key' \
+--data '{"query": "what is 2 + 2"}'
+
+Response: 401 Unauthorized - Rejected by
+
+2. ✅ Correct API Key (Accepted by MCP Server):
+curl --location 'http://127.0.0.1:8001/llm' \
+--header 'Content-Type: application/json' \
+--header 'x-mcp-api-key: my_secret_api_key' \
+--data '{"query": "what is 2 + 2"}'
+
+Response: {"success":true,"result":4,"tool_used":"add_numbers"} - Accepted
+
+3. 🔍 Direct MCP Server Testing:
+Without API Key:
+curl -X POST -H "Content-Type: application/json" \
+-d '{"jsonrpc": "2.0", "method": "tools/list", "id": 1}' \
+http://localhost:8009/mcp
+Response: 401 Unauthorized
+
+With API Key:
+curl -X POST -H "Content-Type: application/json" \
+-H "x-api-key: my_secret_api_key" \
+-d '{"jsonrpc": "2.0", "method": "tools/list", "id": 1}' \
+http://localhost:8009/mcp
+Response: Works properly
+
+
+🏗️ Architecture
+Authenticated MCP Server (mcp_auth_server.py) on port 8009
+Uses Starlette middleware for authentication
+Validates x-api-key header
+Rejects unauthorized requests with 401
+FastAPI Client (fastapi_client.py) on port 8001
+Passes through API key from client to MCP server
+No authentication logic in FastAPI client
+MCP server handles all authentication
+Any Other Client can connect directly to port 8009
+Must provide x-api-key: my_secret_api_key header
+Authentication is enforced at the MCP server level
+
+==== valid api keys ==========
+my_secret_api_key ✅
+another_valid_key ✅
+admin_key
+
+🎯 How to Restart Servers Properly
+=== Option 1: Use the Restart Script (Recommended) == 
+python3 restart_servers.py
+
+
+=== Option 2: Manual Restart =====
+# Stop servers
+pkill -f "uvicorn.*fastapi_client"
+pkill -f "python.*mcp"
+
+# Start MCP server
+python3 mcp2.py &
+sleep 3
+
+# Start FastAPI client  
+uvicorn fastapi_client:app --host 0.0.0.0 --port 8001 --reload &
+sleep 3
+
+= ✅ Working Test Commands ==
+curl --location 'http://127.0.0.1:8001/llm' \
+--header 'Content-Type: application/json' \
+--header 'x-mcp-api-key: my_secret_api_key' \
+--data '{"query": "what is 2 + 2"}'
+
+=== Invalid API Key:
+curl --location 'http://127.0.0.1:8001/llm' \
+--header 'Content-Type: application/json' \
+--header 'x-mcp-api-key: wrong_key' \
+--data '{"query": "what is 5 + 3"}'

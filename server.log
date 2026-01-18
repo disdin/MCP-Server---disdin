@@ -1,0 +1,167 @@
+nohup: ignoring input
+
+
+╭─ FastMCP 2.0 ──────────────────────────────────────────────────────────────╮
+│                                                                            │
+│        _ __ ___ ______           __  __  _____________    ____    ____     │
+│       _ __ ___ / ____/___ ______/ /_/  |/  / ____/ __ \  |___ \  / __ \    │
+│      _ __ ___ / /_  / __ `/ ___/ __/ /|_/ / /   / /_/ /  ___/ / / / / /    │
+│     _ __ ___ / __/ / /_/ (__  ) /_/ /  / / /___/ ____/  /  __/_/ /_/ /     │
+│    _ __ ___ /_/    \__,_/____/\__/_/  /_/\____/_/      /_____(_)____/      │
+│                                                                            │
+│                                                                            │
+│                                                                            │
+│    🖥️  Server name:     MyHttpFastMCP                                       │
+│    📦 Transport:       Streamable-HTTP                                     │
+│    🔗 Server URL:      http://0.0.0.0:8006/mcp                             │
+│                                                                            │
+│    📚 Docs:            https://gofastmcp.com                               │
+│    🚀 Deploy:          https://fastmcp.cloud                               │
+│                                                                            │
+│    🏎️  FastMCP version: 2.11.1                                              │
+│    🤝 MCP version:     1.12.2                                              │
+│                                                                            │
+╰────────────────────────────────────────────────────────────────────────────╯
+
+
+[08/07/25 12:09:47] INFO     Starting MCP server 'MyHttpFastMCP'  server.py:1519
+                             with transport 'http' on                           
+                             http://0.0.0.0:8006/mcp                            
+/home/amitgupta/.local/lib/python3.10/site-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+  warnings.warn(  # deprecated in 14.0 - 2024-11-09
+/home/amitgupta/.local/lib/python3.10/site-packages/uvicorn/protocols/websockets/websockets_impl.py:17: DeprecationWarning: websockets.server.WebSocketServerProtocol is deprecated
+  from websockets.server import WebSocketServerProtocol
+INFO:     Started server process [387948]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8006 (Press CTRL+C to quit)
+MongoDB connection established successfully
+Starting FastMCP Server...
+INFO:     127.0.0.1:58312 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45270 - "GET /logs-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45276 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:45276 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45286 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:45288 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:45286 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:45288 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45296 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:45296 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45306 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:45306 - "POST /mcp/ HTTP/1.1" 200 OK
+Logged tool call: add_numbers - Success
+INFO:     127.0.0.1:45308 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:45308 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54762 - "GET /logs-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54768 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54768 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54774 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54778 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54774 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54778 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54794 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54794 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54756 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54756 - "POST /mcp/ HTTP/1.1" 200 OK
+Logged tool call: greet - Success
+INFO:     127.0.0.1:54772 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54772 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54788 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54788 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54800 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54810 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54800 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54810 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54820 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54820 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54824 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54824 - "POST /mcp/ HTTP/1.1" 200 OK
+Logged tool call: calculate_tip - Success
+INFO:     127.0.0.1:54828 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54828 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54836 - "GET /logs-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34508 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:34508 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34522 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:34534 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:34522 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:34534 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34538 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:34538 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34544 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:34544 - "POST /mcp/ HTTP/1.1" 200 OK
+Logged tool call: get_weather - Success
+INFO:     127.0.0.1:34560 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:34560 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /logs-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49230 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49230 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49236 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49252 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49236 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49252 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49266 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49266 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49272 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49272 - "POST /mcp/ HTTP/1.1" 200 OK
+Logged tool call: add_numbers - Success
+INFO:     127.0.0.1:49288 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49288 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49296 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49296 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49312 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49328 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49312 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49328 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49336 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49336 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49348 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49348 - "POST /mcp/ HTTP/1.1" 200 OK
+Logged tool call: greet - Success
+INFO:     127.0.0.1:49354 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49354 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49362 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49362 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49364 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49366 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49364 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:49366 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49374 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49374 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49388 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49388 - "POST /mcp/ HTTP/1.1" 200 OK
+Logged tool call: get_weather - Success
+INFO:     127.0.0.1:49402 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:49402 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43394 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:43394 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43396 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:43410 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:43396 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:43410 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43424 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:43424 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43436 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:43436 - "POST /mcp/ HTTP/1.1" 200 OK
+Logged tool call: calculate_tip - Success
+INFO:     127.0.0.1:43446 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:43446 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43460 - "GET /logs-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57178 - "GET /logs-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57178 - "GET /logs-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41946 - "GET /logs-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57190 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56348 - "GET /logs-status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60916 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:60916 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60920 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:60922 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:60920 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:60922 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60930 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:60930 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60946 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:60946 - "POST /mcp/ HTTP/1.1" 200 OK
+Logged tool call: get_weather - Success
+INFO:     127.0.0.1:60948 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:60948 - "DELETE /mcp/ HTTP/1.1" 200 OK
